@@ -1,0 +1,79 @@
+{
+  "kind": "collectionType",
+  "collectionName": "architecture_pages",
+  "info": {
+    "singularName": "architecture-page",
+    "pluralName": "architecture-pages",
+    "displayName": "ArchitecturePage"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {
+    "i18n": {
+      "localized": true
+    }
+  },
+  "attributes": {
+    "slug": {
+      "type": "string"
+    },
+    "sloganArq1": {
+      "type": "string"
+    },
+    "sloganArq2": {
+      "type": "string"
+    },
+    "sloganArq3": {
+      "type": "string"
+    },
+    "archStatement": {
+      "type": "text"
+    },
+    "disenoUrbano": {
+      "type": "string"
+    },
+    "edificacion": {
+      "type": "string"
+    },
+    "tramitacionLicencias": {
+      "type": "string"
+    },
+    "sostenibilidad": {
+      "type": "string"
+    },
+    "urbanDesignSubtitle": {
+      "type": "string"
+    },
+    "urbanDesignText": {
+      "type": "text"
+    },
+    "edificationSubtitle": {
+      "type": "text"
+    },
+    "edificationText": {
+      "type": "text"
+    },
+    "licensesSubtitle": {
+      "type": "text"
+    },
+    "licensesText": {
+      "type": "text"
+    },
+    "sostenibilitySubtitle": {
+      "type": "text"
+    },
+    "sostenibilityText": {
+      "type": "text"
+    },
+    "ourExperts": {
+      "type": "string"
+    },
+    "juanRole": {
+      "type": "string"
+    },
+    "jokinRole": {
+      "type": "string"
+    }
+  }
+}
